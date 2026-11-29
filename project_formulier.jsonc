@@ -1,0 +1,58 @@
+
+/* Stap 1: Kopieer dit bestand en plak hem terug, zodat je het weer kan gebruiken later
+    Stap 2: Vul de gegevens in voor je huidige project
+         - "poster" is de afbeelding die de film gepresenteerd op de hoofdpagina
+         - als je inplaats van een naam een insta wil invoeren, zet dan
+         <a href="https://www.instagram.com/username/" target="_blank" rel="noopener noreferrer">@username</a>
+         neer achter "name"
+         - let op dat als je meer mensen toevoegd, een persoon wordt gedefineerd tussen de { en }
+         en dat er een een komma (,) moet tussen de personen
+         - wil je een wat ruimte creeren in de lijst met mensen, voeg dan een {"type": spacer} toe
+         - tussen de titels van de afbeeldingen ook een komma (,) om aan te geven dat er meerdere zijn
+*/
+
+
+{
+        "id": "hoe-de-film-gaat-heten-in-de-url",
+        "title": "Titel van de film",
+        "year": "2026",
+        "type": "Short Film/Reclame/Speelfilm/18+Content",
+
+        "poster": "afbeeldingen/map_van_deze_film/titel_van_jpg_bestand.jpg",
+
+        "video": "https://www.youtube.com/embed/fAG5CMvWSO4",
+
+
+        "description": "Korte beschrijving van de film",
+
+        "cast": [
+            {
+                "role": "Fictieve naam",
+                "name": "Echte naam/instagram"
+            },
+            {
+                "role": "-",
+                "name": "-"
+            }
+        ],
+
+        "credits": [
+            {
+                "role": "Cameraman",
+                "name": "Foppe Poederbach"
+            },
+            {
+                "role": "Cameraman",
+                "name": "Foppe Poederbach"
+            },
+            {"type": "spacer"}
+        ],
+
+        "stills": ["afbeeldingen/naam_map/still-1.jpg",
+        "afbeeldingen/naam_map/still-2.jpg"
+        ]
+    }
+
+
+/* Stap 3: Kopieer nu dit ingevulde deel (tussen de twee {}) en voeg het toe aan projecten.json
+*/
