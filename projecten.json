@@ -1,0 +1,236 @@
+[
+    {
+        "id": "kickstart",
+        "title": "Kick start",
+        "year": "2026",
+        "type": "Short Film",
+
+        "poster": "afbeeldingen/kickstart/regiseursss.png",
+
+        "video": "https://www.youtube.com/embed/fAG5CMvWSO4",
+
+
+        "description": "Korte beschrijving van de film",
+
+        "cast": [
+            {
+                "role": "Fictieve naam",
+                "name": "Echte naam/instagram"
+            },
+            {
+                "role": "-",
+                "name": "-"
+            }
+        ],
+
+        "credits": [
+            {
+                "role": "Cameraman",
+                "name": "Foppe Poederbach"
+            },
+            {
+                "role": "Cameraman",
+                "name": "Foppe Poederbach"
+            },
+            {"type": "spacer"}
+        ],
+
+        "stills": ["afbeeldingen/kickstart/regiseursss.png",
+        "afbeeldingen/kickstart/serieuze camera dingen maar wazig.png",
+        "afbeeldingen/kickstart/serieuze cameraman.png"
+        ]
+    },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+    {
+        "id": "la_scala",
+        "title": "La Scala",
+        "year": "2026",
+        "type": "Short Film",
+
+        "poster": "afbeeldingen/kickstart/regiseursss.png",
+
+
+        "video": "https://player.vimeo.com/video/1241754528?autoplay=1",
+
+
+        "description": "Korte beschrijving van de film",
+
+        "cast": [
+            {
+                "role": "Fictieve naam",
+                "name": "Echte naam/instagram"
+            },
+            {
+                "role": "-",
+                "name": "-"
+            }
+        ],
+
+"credits": [
+        {
+            "role": "Regie",
+            "name": "@elia.mitalas"
+        },
+        {
+            "role": "Cinematografie",
+            "name": "@nathan_doeswijk"
+        },
+        {
+            "role": "Editor",
+            "name": "@elia.mitalas"
+        },
+        {
+            "role": "Music",
+            "name": "@kristijonas893"
+        },
+        {
+            "role": "Sound design",
+            "name": "@kristijonas893"
+        },
+        {
+            "role": "Boom operator",
+            "name": "@kristijonas893"
+        },
+        {
+            "type": "spacer"
+        }
+    ],
+
+        "stills": ["afbeeldingen/kickstart/regiseursss.png",
+        "afbeeldingen/kickstart/serieuze camera dingen maar wazig.png",
+        "afbeeldingen/kickstart/serieuze cameraman.png"
+        ]
+    },
+
+
+
+
+
+
+
+
+
+    {
+        "id": "stromende_teleurstellingen",
+        "title": "Stromende Teleurstellingen",
+        "year": "2026",
+        "type": "Music Video",
+
+        "poster": "afbeeldingen/stromende/8aea5f31-179c-471a-b3cf-22676c30c1f3.JPG",
+
+        "video": "https://www.youtube.com/embed/qhG4GsSZuYQ?autoplay=1&mute=1",
+
+
+        "description": "Stromende Teleurstellingen van Divya Kohli vertelt het verhaal van blijven hopen terwijl teleurstellingen zich blijven opstapelen. Regen, mist en wachten worden beelden voor een relatie die langzaam verdwijnt. Uiteindelijk blijft één gedachte over: laat niets je tegenhouden om verder te gaan",
+
+        "cast": [
+        ],
+
+        "credits": [
+            {
+                "role": "Regie",
+                "name": "@elia.mitalas & @mitalasjj"
+            },
+            {
+                "role": "Productie",
+                "name": "Divya Kohli"
+            },
+            {
+                "role": "Cinematografie",
+                "name": "@nathan_doeswijk"
+            },
+            {
+                "role": "Editor",
+                "name": "@timmstraverr"
+            },
+            {
+                "role": "Art",
+                "name": "@vleurverhagen"
+            },
+            {
+                "role": "Visagie",
+                "name": "@elinenipperus"
+            },
+            {
+                "role": "Titels",
+                "name": "@dexkerr"
+            },
+            {
+                "role": "Catering",
+                "name": "La Scala Den Haag"
+            },
+            {
+                "type": "spacer"
+            }
+    ],
+
+        "stills": ["afbeeldingen/stromende/8aea5f31-179c-471a-b3cf-22676c30c1f3.JPG",
+        "afbeeldingen/stromende/37e566e3-8e70-4b0b-901c-76724f074ae6.JPG",
+        "afbeeldingen/stromende/53941627-c02e-4fe1-a312-ced211e53f17 2.JPG"
+        ]
+    },
+
+
+
+{
+        "id": "joyce",
+        "title": "JOYCE",
+        "year": "?",
+        "type": "?",
+
+        "poster": "afbeeldingen/kickstart/.png",
+
+        "video": "https://player.vimeo.com/video/1241262435?autoplay=1&muted=1",
+
+
+        "description": "Korte beschrijving van de film",
+
+    "credits": [
+        {
+            "role": "Artist",
+            "name": "Joyce Weber"
+        },
+        {
+            "role": "Regie",
+            "name": "@elia.mitalas"
+        },
+        {
+            "role": "Cinematografie",
+            "name": "@nathan_doeswijk"
+        },
+        {
+            "role": "Editor",
+            "name": "@elia.mitalas"
+        },
+        {
+            "role": "Boom operator",
+            "name": "@kristijonas893"
+        },
+        {
+            "type": "spacer"
+        }
+    ],
+
+        "stills": ["afbeeldingen/kickstart/regiseursss.png",
+        "afbeeldingen/kickstart/serieuze camera dingen maar wazig.png",
+        "afbeeldingen/kickstart/serieuze cameraman.png"
+        ]
+    }
+
+]
