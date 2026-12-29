@@ -2,10 +2,10 @@
     {
         "id": "kickstart",
         "title": "Kick start",
-        "year": "2026",
+        "year": "Okt 2026",
         "type": "Short Film",
 
-        "poster": "afbeeldingen/kickstart/regiseursss.png",
+        "poster": "afbeeldingen/kickstart/thumb_kickstart.jpg",
 
         "video": "https://www.youtube.com/embed/fAG5CMvWSO4",
 
@@ -60,10 +60,10 @@
     {
         "id": "la_scala",
         "title": "La Scala",
-        "year": "2026",
-        "type": "Short Film",
+        "year": "Nov 2026",
+        "type": "Campagne",
 
-        "poster": "afbeeldingen/kickstart/regiseursss.png",
+        "poster": "afbeeldingen/lascala/thumb_la scala.jpg",
 
 
         "video": "https://player.vimeo.com/video/1241754528?autoplay=1",
@@ -126,13 +126,65 @@
 
 
 
+{
+        "id": "mijn-vrouwelijke-lijn",
+        "title": "Mijn vrouwelijke lijn",
+        "year": "Nov 2026",
+        "type": "Short Film",
+
+        "poster": "afbeeldingen/mijn-vrouwelijke-lijn/thumb_mijn vrouwelijke lijn.jpg",
+
+        "video": "https://player.vimeo.com/video/1241262435?autoplay=1&muted=1",
+
+
+        "description": "Korte beschrijving van de film",
+
+    "credits": [
+        {
+            "role": "Artist",
+            "name": "Joyce Weber"
+        },
+        {
+            "role": "Regie",
+            "name": "@elia.mitalas"
+        },
+        {
+            "role": "Cinematografie",
+            "name": "@nathan_doeswijk"
+        },
+        {
+            "role": "Editor",
+            "name": "@elia.mitalas"
+        },
+        {
+            "role": "Boom operator",
+            "name": "@kristijonas893"
+        },
+        {
+            "type": "spacer"
+        }
+    ],
+
+        "stills": ["afbeeldingen/kickstart/regiseursss.png",
+        "afbeeldingen/kickstart/serieuze camera dingen maar wazig.png",
+        "afbeeldingen/kickstart/serieuze cameraman.png"
+        ]
+    },
+
+
+
+
+
+
+
+
     {
         "id": "stromende_teleurstellingen",
         "title": "Stromende Teleurstellingen",
         "year": "2026",
-        "type": "Music Video",
+        "type": "Muziek Video",
 
-        "poster": "afbeeldingen/stromende/8aea5f31-179c-471a-b3cf-22676c30c1f3.JPG",
+        "poster": "afbeeldingen/stromende/thumb_stromendeteleurstellingen.jpg",
 
         "video": "https://www.youtube.com/embed/qhG4GsSZuYQ?autoplay=1&mute=1",
 
@@ -183,53 +235,6 @@
         "stills": ["afbeeldingen/stromende/8aea5f31-179c-471a-b3cf-22676c30c1f3.JPG",
         "afbeeldingen/stromende/37e566e3-8e70-4b0b-901c-76724f074ae6.JPG",
         "afbeeldingen/stromende/53941627-c02e-4fe1-a312-ced211e53f17 2.JPG"
-        ]
-    },
-
-
-
-{
-        "id": "joyce",
-        "title": "JOYCE",
-        "year": "?",
-        "type": "?",
-
-        "poster": "afbeeldingen/kickstart/.png",
-
-        "video": "https://player.vimeo.com/video/1241262435?autoplay=1&muted=1",
-
-
-        "description": "Korte beschrijving van de film",
-
-    "credits": [
-        {
-            "role": "Artist",
-            "name": "Joyce Weber"
-        },
-        {
-            "role": "Regie",
-            "name": "@elia.mitalas"
-        },
-        {
-            "role": "Cinematografie",
-            "name": "@nathan_doeswijk"
-        },
-        {
-            "role": "Editor",
-            "name": "@elia.mitalas"
-        },
-        {
-            "role": "Boom operator",
-            "name": "@kristijonas893"
-        },
-        {
-            "type": "spacer"
-        }
-    ],
-
-        "stills": ["afbeeldingen/kickstart/regiseursss.png",
-        "afbeeldingen/kickstart/serieuze camera dingen maar wazig.png",
-        "afbeeldingen/kickstart/serieuze cameraman.png"
         ]
     }
 
