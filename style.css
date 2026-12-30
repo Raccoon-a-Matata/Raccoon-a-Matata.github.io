@@ -821,3 +821,194 @@ nav a:hover::after {
         display: none;
     }
 }
+
+
+
+
+
+
+
+/* =========================================================
+   GALLERY
+========================================================= */
+
+#gallery {
+    width: 75%;
+    max-width: 1200px;
+    margin: 0 auto 60px;
+}
+
+#gallery .photo-grid {
+    columns: 3;
+    column-gap: 10px;
+    margin-top: 30px;
+}
+
+#gallery .photo-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    break-inside: avoid;
+}
+
+#gallery .photo-grid img:hover {
+    transform: scale(1.01);
+}
+
+
+/* =========================================================
+   LIGHTBOX
+========================================================= */
+
+#lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+    padding: 50px 70px;
+
+    background: rgba(10, 12, 25, 0.96);
+
+    align-items: center;
+    justify-content: center;
+
+    z-index: 1000;
+}
+
+#lightbox img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+
+    border-radius: 5px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+#lightbox button {
+    background: rgba(255, 255, 255, 0.08);
+    border: none;
+    border-radius: 50%;
+
+    width: 48px;
+    height: 48px;
+
+    color: white;
+    font-size: 30px;
+    line-height: 1;
+
+    cursor: pointer;
+    transition: background 0.2s ease, opacity 0.2s ease;
+}
+
+#lightbox button:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+#previous {
+    position: absolute;
+    left: 25px;
+}
+
+#next {
+    position: absolute;
+    right: 25px;
+}
+
+#close {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+}
+
+
+/* =========================================================
+   TABLET RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    #gallery {
+        width: 90%;
+    }
+
+    #gallery .photo-grid {
+        columns: 2;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE RESPONSIVE
+========================================================= */
+
+@media (max-width: 550px) {
+
+    #gallery {
+        width: 94%;
+        margin-bottom: 35px;
+    }
+
+    #gallery .photo-grid {
+        columns: 2;
+        column-gap: 8px;
+        margin-top: 20px;
+    }
+
+    #gallery .photo-grid img {
+        margin-bottom: 8px;
+        border-radius: 8px;
+    }
+
+    /* LIGHTBOX */
+
+    #lightbox {
+        padding: 55px 10px 20px;
+    }
+
+    #lightbox img {
+        max-width: 100%;
+        max-height: 75vh;
+        border-radius: 6px;
+    }
+
+    #lightbox button {
+        width: 42px;
+        height: 42px;
+        font-size: 26px;
+    }
+
+    #previous {
+        left: 8px;
+    }
+
+    #next {
+        right: 8px;
+    }
+
+    #close {
+        top: 10px;
+        right: 10px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL PHONES
+========================================================= */
+
+@media (max-width: 360px) {
+
+    #gallery .photo-grid {
+        columns: 1;
+    }
+
+}
+
